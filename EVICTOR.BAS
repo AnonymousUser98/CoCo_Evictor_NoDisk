@@ -12,6 +12,11 @@
 12 REM*    EDMONDSON         *
 13 REM*                      *
 14 REM************************
+
+15 REM*********************************************************************
+16 REM* Modified by AnonymousUser98 in 2026 for easier use with emulators *
+17 REM*********************************************************************
+
 100 CLEAR1500
 110 CLS:INPUT"CAN YOUR COMPUTER HANDLE THE    SPEED-UP POKE";A$:IF LEFT$(A$,1)="Y" THEN HI=65495:LO=65494 ELSE HI=32768:LO=32768 ' POKE WHERE IT WON'T HURT ANYTHING
 120 INPUT"INITIATE 'TOPTEN/EVC' FILE? TYPE'YES' IF YOU WANT TO";A$:IF A$="YES" THEN GOSUB50000
